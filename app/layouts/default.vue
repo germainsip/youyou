@@ -37,11 +37,11 @@ const navItems = computed<NavigationMenuItem[][]>(() => [
         <NuxtLink to="/" class="flex items-center gap-2.5 px-1 py-1 min-w-0">
           <img
             src="/favicon.svg"
-            alt="YouYou Stock"
+            alt="KesKona"
             class="size-8 shrink-0"
           />
           <div v-if="!collapsed" class="min-w-0">
-            <p class="truncate text-sm font-semibold text-highlighted">YouYou Stock</p>
+            <p class="truncate text-sm font-semibold text-highlighted">KesKona</p>
             <p class="truncate text-xs text-muted">Maison & Garde-manger</p>
           </div>
         </NuxtLink>

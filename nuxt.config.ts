@@ -8,7 +8,7 @@ export default defineNuxtConfig({
 
   app: {
     head: {
-      title: 'YouYou Stock — Gestion du stock maison',
+      title: 'KesKona — Gestion du stock maison',
       htmlAttrs: {
         lang: 'fr'
       },
