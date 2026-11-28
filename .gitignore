@@ -1,0 +1,12 @@
+node_modules
+.nuxt
+.output
+.nitro
+.cache
+dist
+data/*.db
+data/*.db-shm
+data/*.db-wal
+*.sqlite
+*.db
+.DS_Store
