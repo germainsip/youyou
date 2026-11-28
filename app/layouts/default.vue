@@ -35,9 +35,11 @@ const navItems = computed<NavigationMenuItem[][]>(() => [
     >
       <template #header="{ collapsed }">
         <NuxtLink to="/" class="flex items-center gap-2.5 px-1 py-1 min-w-0">
-          <div class="flex size-8 shrink-0 items-center justify-center rounded-lg bg-primary text-inverted shadow-xs">
-            <UIcon name="i-lucide-package-check" class="size-5" />
-          </div>
+          <img
+            src="/favicon.svg"
+            alt="YouYou Stock"
+            class="size-8 shrink-0"
+          />
           <div v-if="!collapsed" class="min-w-0">
             <p class="truncate text-sm font-semibold text-highlighted">YouYou Stock</p>
             <p class="truncate text-xs text-muted">Maison & Garde-manger</p>
